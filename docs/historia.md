@@ -147,6 +147,18 @@ El sello se rompe y el Devorador sale de la Fortaleza. Cada opción solo aparece
 | Luchar con lo que tengas | — | −90 |
 
 Si el Devorador ha sido debilitado en la escena 9, el daño se reduce a la mitad.
+
+**Decisión:** para no calcular nada en el motor, **duplicamos las opciones** de esta escena. Cada opción existe dos veces: una pide el objeto "Devorador debilitado" y aplica la mitad de daño, y la otra se muestra cuando no lo tienes y aplica el daño completo.
+
+| Opción | Daño normal | Daño con el Devorador debilitado |
+|--------|-------------|----------------------------------|
+| Dragón | −5 | −3 |
+| Punto débil + arma encantada | −10 | −5 |
+| Arma encantada | −25 | −13 |
+| Aliados | −35 | −18 |
+| Espada | −60 | −30 |
+| Lo que tengas | −90 | −45 |
+
 Después se aplica el destino según la condición: salud > 0 → **Victoria**; salud 0 → **Derrota**.
 
 ### Finales
@@ -201,12 +213,15 @@ No hay bucles: todas las flechas avanzan y cualquier ruta termina en Victoria o 
 | Arco de luz | 4 | Arma encantada |
 | Hacha rúnica | 5 | Arma encantada |
 | Punto débil del Devorador | 7 | Mejor ataque final |
+| Devorador debilitado | 9 | Activa las opciones de daño reducido en 10 |
 
 ### Aliados
 
 Bram (3), elfos (4), enanos (5) y el dragón Vharak (8).
 
-**Propuesta:** guardar los aliados como objetos del inventario (por ejemplo, "Juramento de los elfos"). Así reutilizamos `Inventario` y las condiciones por objeto que ya tenemos que hacer, sin crear tablas nuevas.
+**Decisión:** los aliados se guardan como **objetos del inventario** ("Aliado: Bram", "Aliado: elfos", "Aliado: enanos", "Aliado: dragón Vharak"). Así reutilizamos `Inventario` y las condiciones por objeto, sin crear tablas nuevas. Perder un aliado (como sacrificar a Bram) es quitar ese objeto del inventario.
+
+"Devorador debilitado" también es un objeto que se añade en la escena 9.
 
 ### Ayudas (dificultad fácil)
 
@@ -218,5 +233,4 @@ Cada opción lleva una ayuda que avisa de su consecuencia, por ejemplo: *"Perder
 
 - Textos definitivos de cada escena y opción, en español e inglés.
 - Ajustar los números de daño al probar: con la mejor preparación tiene que ser fácil ganar, y sin nada casi imposible.
-- Decidir cómo se guarda "Devorador debilitado" (un objeto o una condición).
 - Pasarlo todo a `datos.sql` cuando esté el esquema.
