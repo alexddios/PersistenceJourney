@@ -19,4 +19,8 @@ target/
 
 # Archivos del sistema
 .DS_Store
-Thumbs.dbtarget/
+Thumbs.db
+
+# Base de datos local (se genera con schema.sql y datos.sql)
+data/
+*.db
