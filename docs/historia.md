@@ -2,6 +2,10 @@
 
 > Historia n.º 1 de la guía del proyecto (apartado 5.2). Género: fantasía / aventura.
 
+> **Estado:** las escenas de este documento **no son definitivas**, pero se acercan mucho a la versión final. Seguramente añadiremos escenas de lore entre medias para dar contexto al mundo, sin que cambien mucho el árbol de decisiones ni los finales.
+>
+> **Idiomas definitivos:** español (ES) e inglés (EN).
+
 ## Punto de partida (dado por el profesor)
 
 Lo que no podemos cambiar:
@@ -231,6 +235,7 @@ Cada opción lleva una ayuda que avisa de su consecuencia, por ejemplo: *"Perder
 
 ## Pendiente de concretar
 
-- Textos definitivos de cada escena y opción, en español e inglés.
+- Textos definitivos de cada escena, opción y ayuda, en español e inglés.
+- Escenas de lore intermedias, si hacen falta.
 - Ajustar los números de daño al probar: con la mejor preparación tiene que ser fácil ganar, y sin nada casi imposible.
 - Pasarlo todo a `datos.sql` cuando esté el esquema.
