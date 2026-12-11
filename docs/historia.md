@@ -11,108 +11,177 @@ Lo que no podemos cambiar:
 - Las civilizaciones están al borde de la desaparición y las **alianzas entre reinos son frágiles**.
 - Tendrá que **reunir aliados**, descubrir el **verdadero origen de la amenaza** y decidir **qué está dispuesta a sacrificar** para salvar ese mundo.
 
-Requisitos del juego que la historia debe cumplir:
+Todo lo demás (nombres, giro argumental, árbol de decisiones) lo hemos decidido nosotros.
 
-- Una única escena de inicio.
-- Un único final de **derrota** (game over) y **varios finales de victoria**.
-- Decisiones con consecuencias: cambios de salud y reputación, objetos y rutas alternativas.
-- Sin bucles sin salida y relativamente corta.
+## Cómo funciona la historia
 
-Todo lo demás (nombres, giro argumental y finales) lo hemos decidido nosotros.
+- **Un único final de victoria:** derrotar al Devorador, la verdadera amenaza. No importa cómo: con un arma encantada, con un dragón o casi sin nada.
+- **Un único final de derrota:** si la salud llega a 0, has muerto y se acabó la partida.
+- **El árbol se abre por el camino.** Cada encuentro te deja elegir entre arriesgarte (pierdes salud, pero ganas objetos o aliados) o evitarlo (no pierdes nada, pero tampoco ganas nada).
+- **Lo que consigues decide lo difícil que es el combate final.** Con un arma encantada y aliados, el Devorador apenas te hace daño. Sin nada, puedes ganar igual, pero probablemente mueras.
+- **La reputación abre o cierra puertas:** hay aliados que solo te ayudan si eres BUENO, y caminos rápidos que solo toma alguien MALVADO.
 
 ---
 
 ## El mundo
 
-**Eldoria** es un continente donde conviven tres reinos:
+**Eldoria** es un continente con tres reinos:
 
 | Reino | Pueblo | Situación |
 |-------|--------|-----------|
-| **Valdoria** | Humanos | El reino más poderoso. Gobierna el **rey Aldric**. Guarda el **Cristal de Invocación**. |
+| **Valdoria** | Humanos | El más poderoso. Gobierna el **rey Aldric**, que es quien ha invocado al protagonista. |
 | **Sylvaren** | Elfos del bosque | Desconfían de los humanos. Gobierna la **reina Ithil**. |
 | **Khar-Dum** | Enanos de la montaña | Pragmáticos. Llevan años cerrando grietas en sus minas. |
 
-Desde hace treinta años se abren **grietas** por todo el continente. De ellas salen criaturas de sombra que arrasan aldeas. Todos culpan a **Morvath**, el "Señor Demoníaco", que vive en la **Fortaleza de Ceniza**.
+Desde hace treinta años se abren **grietas** por todo el continente, y de ellas salen criaturas de sombra. Todos culpan a **Morvath**, el "Señor Demoníaco" de la **Fortaleza de Ceniza**.
 
-### El secreto (lo que el jugador descubre en el nudo)
+### El secreto (se descubre en el nudo)
 
-- Morvath **no es un demonio**: es la persona que el rey invocó hace treinta años, también de nuestro mundo.
-- Cada invocación con el Cristal **rasga el velo entre mundos**. Las grietas y las criaturas son la consecuencia.
-- Morvath lo descubrió, se negó a seguir sirviendo al rey y huyó. Desde entonces intenta destruir el Cristal.
-- El rey Aldric lo sabe, pero usa la "amenaza demoníaca" para que los otros reinos dependan de él. Para eso invoca un héroe nuevo.
-
-**El sacrificio final:** el Cristal es también la única forma de volver a casa. Destruirlo salva Eldoria, pero el protagonista se queda atrapado para siempre.
+- Morvath **no es el Señor Demoníaco**: es el guardián invocado hace treinta años, también de nuestro mundo.
+- El verdadero enemigo es **el Devorador**, un demonio antiguo. Morvath lo encerró en la Fortaleza usando su propia vida como sello.
+- El sello se está rompiendo: las grietas son el Devorador escapando poco a poco.
+- El rey prefirió culpar a Morvath porque un enemigo común mantiene unidos a los reinos bajo su mando.
 
 ---
 
-## Estructura
+## Escenas
 
 ### Inicio
 
-1. **El círculo de invocación** *(escena inicial)*. El protagonista despierta en el centro de un círculo de runas, en la sala del trono de Valdoria. El rey Aldric le llama "guardián" y le pide que acabe con Morvath. En la confusión, un sirviente anciano le mira con miedo.
-2. **El encargo del rey.** Si acepta, el rey le entrega la **Espada de Valdoria** y le explica que sin elfos y enanos no hay ejército capaz de asaltar la Fortaleza de Ceniza.
-3. **Los barrios bajos.** Si huye, encuentra a **Bram**, el viejo escudero del guardián anterior, que le da el **Diario del guardián anterior** y le advierte: *"No eres el primero"*.
+**1. El círculo de invocación** *(escena inicial)*
+El protagonista despierta en un círculo de runas, en la sala del trono de Valdoria. El rey Aldric le llama "guardián" y le pide acabar con Morvath.
+
+| Opción | Efecto | Destino |
+|--------|--------|---------|
+| Aceptar la misión | +Espada de Valdoria | 2 |
+| Huir del castillo | — | 3 |
+
+**2. Audiencia con el rey**
+El rey explica que sin elfos ni enanos no hay ejército. Le da un mapa.
+
+| Opción | Efecto | Destino |
+|--------|--------|---------|
+| Ir al bosque de Sylvaren | — | 4 |
+| Ir a las minas de Khar-Dum | — | 5 |
+
+**3. Los barrios bajos**
+**Bram**, el viejo escudero de Morvath, reconoce al protagonista: *"No eres el primero"*.
+
+| Opción | Efecto | Destino |
+|--------|--------|---------|
+| Escuchar a Bram | +Diario del guardián anterior, +aliado Bram, reputación ↑ | 4 |
+| Robarle y marcharse | +Diario, reputación ↓ | 5 |
 
 ### Nudo
 
-4. **El bosque de Sylvaren.** La reina Ithil solo se aliará si el protagonista demuestra que no es otro peón del rey. Puede salvar a un explorador herido (gana reputación, pierde salud y recibe el **Sello élfico**) o exigir la alianza con amenazas (pierde reputación).
-5. **Las minas de Khar-Dum.** Los enanos cuentan que las grietas empezaron *justo después* de la primera invocación. Puede ayudar a sellar una grieta (pierde salud y gana la **Runa de sellado**) o robar la runa (pierde reputación, pero la consigue sin luchar).
-6. **La grieta del paso.** Ataque de criaturas de sombra. Luchar con la espada, huir o usar el Sello o la Runa (sin daño). **Si la salud llega a 0, derrota.**
-7. **El emisario.** Un mensajero de Morvath pide hablar en paz. Escucharle lleva a la verdad; atacarle hace perder reputación y lleva al asalto.
-8. **La Fortaleza de Ceniza.** Asalto directo. Sin aliados o con poca salud, termina en **derrota**. Si sobrevive, Morvath, desarmado, pide que lo escuche antes de morir.
-9. **La verdad de Morvath.** Morvath confiesa quién es. Con el **Diario**, el protagonista puede comprobar que dice la verdad. Decisión clave: **aliarse con Morvath** o **entregarlo al rey**.
+**4. El bosque de Sylvaren**
+Un **lobo de sombra** gigante tiene acorralada a una patrulla élfica.
+
+| Opción | Requisito | Efecto | Destino |
+|--------|-----------|--------|---------|
+| Luchar junto a los elfos | Reputación NORMAL o BUENA | Salud −25, +Arco de luz (arma encantada), +aliados elfos | 5 o 6 |
+| Huir | — | Sin daño, sin recompensa | 5 o 6 |
+| Usar a los elfos de cebo y escapar | — | Reputación ↓↓ | 5 o 6 |
+
+**5. Las minas de Khar-Dum**
+Un derrumbe ha atrapado a varios mineros junto a un **gólem de grieta**.
+
+| Opción | Requisito | Efecto | Destino |
+|--------|-----------|--------|---------|
+| Rescatar a los mineros | — | Salud −20, +Hacha rúnica (arma encantada), +aliados enanos, reputación ↑ | 6 |
+| Robar el hacha del almacén mientras todos miran el derrumbe | — | +Hacha rúnica, reputación ↓ | 6 |
+| Seguir de largo | — | Sin daño, sin recompensa | 6 |
+
+**6. El paso de las grietas** *(aquí se juntan todas las rutas)*
+Una horda de criaturas bloquea el paso hacia la Fortaleza.
+
+| Opción | Requisito | Efecto | Destino |
+|--------|-----------|--------|---------|
+| Que los aliados abran camino | Algún aliado | Salud −5 | 7 u 8 |
+| Abrirse paso con un arma | Espada, arco o hacha | Salud −15 | 7 u 8 |
+| Cruzar corriendo | — | Salud −30 | 7 u 8 |
+
+Si la salud llega a 0 → **Derrota**.
+
+**7. Las ruinas del templo** *(camino largo y seguro)*
+Unos murales cuentan la historia de un demonio sellado. Con el **Diario**, el protagonista entiende que es el Devorador y aprende su punto débil.
+
+| Opción | Requisito | Efecto | Destino |
+|--------|-----------|--------|---------|
+| Descifrar los murales | Diario | +Punto débil del Devorador | 9 |
+| Descansar en el templo | — | Salud +20 | 9 |
+
+**8. El nido del dragón** *(atajo peligroso)*
+**Vharak**, un dragón anciano, vigila el atajo.
+
+| Opción | Requisito | Efecto | Destino |
+|--------|-----------|--------|---------|
+| Pedirle ayuda | Reputación BUENA | +aliado dragón | 9 |
+| Luchar contra él | — | Salud −40 | 9 |
+| Pasar a escondidas | — | Salud −10 | 9 |
+
+Si la salud llega a 0 → **Derrota**.
+
+**9. La verdad de Morvath** *(el sacrificio)*
+En la Fortaleza, Morvath aparece encadenado al sello, viejo y agotado. Confiesa la verdad: él no es el enemigo, el Devorador está a punto de liberarse y solo puede debilitarse a cambio de un sacrificio.
+
+| Opción | Requisito | Efecto | Destino |
+|--------|-----------|--------|---------|
+| Dejar que Morvath dé su vida para debilitar al Devorador | — | El Devorador queda debilitado | 10 |
+| Dar tu propia fuerza al sello | — | Salud −30, el Devorador queda debilitado, reputación ↑ | 10 |
+| Sacrificar a Bram en lugar de a Morvath | Aliado Bram | El Devorador queda debilitado, pierdes a Bram, reputación ↓↓ | 10 |
+| No sacrificar nada | — | — | 10 |
 
 ### Desenlace
 
-10. **Ante el Cristal.** El protagonista vuelve a Valdoria para enfrentarse al rey y llega hasta el Cristal. Aquí decide qué sacrifica:
+**10. El Devorador** *(combate final)*
+El sello se rompe y el Devorador sale de la Fortaleza. Cada opción solo aparece si tienes lo que pide, y cuanto mejor preparado llegues, menos daño recibes.
 
-| Opción | Requisito | Final |
-|--------|-----------|-------|
-| Destruir el Cristal | — | **El último guardián** |
-| Usar el Cristal para volver a casa mientras Morvath lo destruye después | Diario y reputación BUENA | **Dos mundos** |
-| Absorber el poder del Cristal | Reputación MALVADA | **El nuevo Señor Demoníaco** |
-| Enfrentarse a la guardia real | Si la salud llega a 0 | **Derrota** |
+| Opción | Requisito | Daño |
+|--------|-----------|------|
+| Que el dragón lo envuelva en llamas | Aliado dragón | −5 |
+| Golpear su punto débil con el arma encantada | Arma encantada + punto débil | −10 |
+| Atacar con el arma encantada | Arco de luz o hacha rúnica | −25 |
+| Cargar junto a tus aliados | Algún aliado | −35 |
+| Luchar con la Espada de Valdoria | Espada | −60 |
+| Luchar con lo que tengas | — | −90 |
+
+Si el Devorador ha sido debilitado en la escena 9, el daño se reduce a la mitad.
+Después se aplica el destino según la condición: salud > 0 → **Victoria**; salud 0 → **Derrota**.
+
+### Finales
+
+**Victoria: El último guardián.** El Devorador cae y las grietas se cierran. Los tres reinos, por primera vez en treinta años, firman la paz. El protagonista no puede volver a su mundo, pero Eldoria le nombra su último guardián.
+
+**Derrota: Has muerto.** El guardián cae y el Devorador queda libre. Fin de la partida.
 
 ---
 
-## Finales
-
-| # | Final | Tipo | Cómo se llega | Qué pasa |
-|---|-------|------|---------------|----------|
-| F1 | **El último guardián** | Victoria | Destruir el Cristal | Las grietas se cierran para siempre. El protagonista nunca volverá a casa, pero los tres reinos le nombran guardián de Eldoria. Es el final "principal" y da sentido al título. |
-| F2 | **Dos mundos** | Victoria | Diario y reputación BUENA | El protagonista vuelve a su mundo. Morvath se queda y destruye el Cristal, sacrificándose él en su lugar. |
-| F3 | **El nuevo Señor Demoníaco** | Victoria (oscura) | Reputación MALVADA | Absorbe el poder del Cristal, derroca al rey y gobierna Eldoria. Las grietas se cierran, pero el continente cambia un tirano por otro. |
-| F4 | **El campeón del rey** | Victoria (amarga) | Entregar a Morvath al rey | Morvath es ejecutado y el protagonista recibe honores. En la última línea, el Cristal vuelve a brillar: el rey prepara una nueva invocación. |
-| D | **Derrota** | Game over | Salud a 0 (grieta, fortaleza o guardia real) | El guardián cae. Única escena de derrota, a la que se llega desde varios puntos. |
-
----
-
-## Diagrama de escenas
+## Diagrama
 
 ```mermaid
 flowchart TD
-    E1[1. El círculo de invocación] -->|Aceptar| E2[2. El encargo del rey]
+    E1[1. El círculo de invocación] -->|Aceptar| E2[2. Audiencia con el rey]
     E1 -->|Huir| E3[3. Los barrios bajos]
-    E3 -->|Volver al castillo| E2
-    E2 -->|Ir al bosque| E4[4. Bosque de Sylvaren]
-    E2 -->|Ir a las montañas| E5[5. Minas de Khar-Dum]
-    E4 --> E6[6. La grieta del paso]
+    E2 --> E4[4. Bosque de Sylvaren]
+    E2 --> E5[5. Minas de Khar-Dum]
+    E3 -->|Escuchar a Bram| E4
+    E3 -->|Robarle| E5
+    E4 --> E5
+    E4 --> E6[6. El paso de las grietas]
     E5 --> E6
-    E6 --> E7[7. El emisario]
-    E7 -->|Escuchar| E9[9. La verdad de Morvath]
-    E7 -->|Atacar| E8[8. Fortaleza de Ceniza]
-    E8 -->|Sobrevive| E9
-    E9 -->|Aliarse| E10[10. Ante el Cristal]
-    E9 -->|Entregarlo| F4([F4. El campeón del rey])
-    E10 --> F1([F1. El último guardián])
-    E10 -->|Diario + BUENA| F2([F2. Dos mundos])
-    E10 -->|MALVADA| F3([F3. El nuevo Señor Demoníaco])
+    E6 -->|Camino largo| E7[7. Ruinas del templo]
+    E6 -->|Atajo| E8[8. Nido del dragón]
+    E7 --> E9[9. La verdad de Morvath]
+    E8 --> E9
+    E9 --> E10[10. El Devorador]
+    E10 -->|Salud > 0| V([Victoria])
     E6 -->|Salud 0| D([Derrota])
     E8 -->|Salud 0| D
     E10 -->|Salud 0| D
 ```
 
-Todas las rutas avanzan hacia un final: la única vuelta atrás (3 → 2) no crea un bucle, porque desde 2 no se puede volver a 3.
+No hay bucles: todas las flechas avanzan y cualquier ruta termina en Victoria o Derrota.
 
 ---
 
@@ -120,26 +189,34 @@ Todas las rutas avanzan hacia un final: la única vuelta atrás (3 → 2) no cre
 
 ### Condición del personaje
 
-- **Salud:** empieza en 100. Baja en combates y pruebas. Si llega a 0 se va a la derrota.
-- **Reputación:** empieza en NORMAL. Sube a BUENA con actos de ayuda (salvar al explorador, sellar la grieta, escuchar al emisario) y baja a MALVADA con amenazas, robos y traiciones.
+- **Salud:** empieza en 100. Si llega a 0, derrota.
+- **Reputación:** empieza en NORMAL. Sube a BUENA ayudando y baja a MALVADA robando, traicionando o sacrificando a otros.
 
 ### Objetos
 
-| Objeto | Dónde se consigue | Para qué sirve |
-|--------|-------------------|----------------|
-| Espada de Valdoria | 2. El encargo del rey | Luchar en la grieta y en la fortaleza recibiendo menos daño |
-| Diario del guardián anterior | 3. Los barrios bajos | Desbloquea el final F2 y confirma la verdad de Morvath |
-| Sello élfico | 4. Bosque de Sylvaren | Superar la grieta sin daño. Cuenta como aliado élfico |
-| Runa de sellado | 5. Minas de Khar-Dum | Superar la grieta sin daño. Cuenta como aliado enano |
+| Objeto | Dónde | Para qué |
+|--------|-------|----------|
+| Espada de Valdoria | 1 | Arma normal |
+| Diario del guardián anterior | 3 | Descifrar los murales (7) |
+| Arco de luz | 4 | Arma encantada |
+| Hacha rúnica | 5 | Arma encantada |
+| Punto débil del Devorador | 7 | Mejor ataque final |
+
+### Aliados
+
+Bram (3), elfos (4), enanos (5) y el dragón Vharak (8).
+
+**Propuesta:** guardar los aliados como objetos del inventario (por ejemplo, "Juramento de los elfos"). Así reutilizamos `Inventario` y las condiciones por objeto que ya tenemos que hacer, sin crear tablas nuevas.
 
 ### Ayudas (dificultad fácil)
 
-Cada opción tendrá un texto de ayuda que avise de sus consecuencias, por ejemplo: *"Perderás salud, pero los elfos confiarán en ti"*. En dificultad difícil no se muestran.
+Cada opción lleva una ayuda que avisa de su consecuencia, por ejemplo: *"Perderás salud, pero los elfos te deberán un favor"*. En difícil no se muestran.
 
 ---
 
 ## Pendiente de concretar
 
 - Textos definitivos de cada escena y opción, en español e inglés.
-- Valores exactos de daño y umbrales de reputación (se ajustarán al probar).
-- Pasar todo esto a `datos.sql` cuando esté el esquema de la base de datos.
+- Ajustar los números de daño al probar: con la mejor preparación tiene que ser fácil ganar, y sin nada casi imposible.
+- Decidir cómo se guarda "Devorador debilitado" (un objeto o una condición).
+- Pasarlo todo a `datos.sql` cuando esté el esquema.
